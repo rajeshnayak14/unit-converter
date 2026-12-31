@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unit Converter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Unit Converter</h1>
+<form id="converter">
+  <select id="category" name="category">
+    <option value="length">Length</option>
+    <option value="weight">Weight</option>
+    <option value="temperature">Temperature</option>
+  </select>
+  <input type="text" id="value" name="value" placeholder="Value">
+  <select id="from" name="from"></select>
+  <select id="to" name="to"></select>
+  <button type="submit" id="convert">Convert</button>
+</form>
+<div id="error" class="error" role="alert"></div>
+<div id="result" class="result"></div>
+<h2>Recent</h2>
+<ul id="recent"></ul>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
